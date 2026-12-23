@@ -29,7 +29,7 @@ files are byte-identical); only the PAIR-C family label was renamed.
 ## Directory layout
 
 ```
-prototype_8items/
+decisive-lite-prototype/
   README.md                         this file
   LICENSE                           MIT License
   .gitignore                        __pycache__/, *.pyc, .DS_Store
